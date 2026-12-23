@@ -67,4 +67,7 @@ lib/
 
 ## ผู้พัฒนา
 
-มนัสพร จีนเดิม — [@Manatsaporn](https://github.com/Manatsaporn)
+- มนัสพร จีนเดิม — [@Manatsaporn](https://github.com/Manatsaporn)
+- กิตติธัช อิสลาม
+
+**อาจารย์ที่ปรึกษา:** ผศ.อุไรรัตน์ มากจันทร์
