@@ -1,0 +1,9 @@
+Launching lib\main.dart on Chrome in debug mode...
+Waiting for connection from debug service on Chrome...          
+lib/screens/trip_detail_screen.dart:191:41: Error: The method '_cancelBooking' isn't defined for the type 'TripDetailScreen'.
+ - 'TripDetailScreen' is from 'package:pukgo/screens/trip_detail_screen.dart' ('lib/screens/trip_detail_screen.dart').
+Try correcting the name to the name of an existing method, or defining a method named '_cancelBooking'.
+                                        _cancelBooking(context, plan),
+                                        ^^^^^^^^^^^^^^
+Waiting for connection from debug service on Chrome...             43.9s
+Failed to compile application.

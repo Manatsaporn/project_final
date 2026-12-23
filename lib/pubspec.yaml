@@ -1,0 +1,35 @@
+name: pukgo
+description: Pukgo — แอปแนะนำชุมชนและกิจกรรมท่องเที่ยวจังหวัดภูเก็ต
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  characters: ^1.3.0
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  # แผนที่ ใช้ OpenStreetMap ไม่ต้องขอ API key
+  flutter_map: ^8.1.1
+  latlong2: ^0.9.1
+  # ขอตำแหน่งปัจจุบันของผู้ใช้
+  geolocator: ^13.0.4
+  # เปิดแอปแผนที่ของเครื่องเพื่อนำทาง
+  url_launcher: ^6.3.1
+  # ฐานข้อมูลและระบบสมาชิก
+  supabase_flutter: ^2.8.0
+  # เก็บการยินยอมคุกกี้ไว้ในเครื่อง
+  shared_preferences: ^2.3.3
+  # เลือกรูปจากเครื่องเพื่ออัปโหลด
+  image_picker: ^1.1.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
